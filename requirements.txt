@@ -1,0 +1,11 @@
+tensorflow>=2.20
+roboflow>=1.1
+opencv-python-headless>=4.9
+pillow>=10.0
+imagehash>=4.3
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.9
+seaborn>=0.13
+scikit-learn>=1.5
+streamlit>=1.40
